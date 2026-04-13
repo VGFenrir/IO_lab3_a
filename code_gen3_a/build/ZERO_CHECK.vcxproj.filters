@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\kajet\Documents\inzynieria\lab4\code_gen3_a\build\CMakeFiles\5a676e81293ba49826a2391f474b6c4b\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{107085AD-A3F0-30AF-A12E-111815B2E938}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

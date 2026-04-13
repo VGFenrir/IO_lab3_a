@@ -1,0 +1,26 @@
+[
+{
+  "directory": "C:/Users/kajet/Documents/inzynieria/lab4/code_gen3_a/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.4\\bin\\mingw\\bin\\G__~1.EXE -IC:/Users/kajet/Documents/inzynieria/lab4/code_gen3_a/. -g -std=gnu++14 -fdiagnostics-color=always -o CMakeFiles\\code_gen.dir\\Pies.cpp.obj -c C:\\Users\\kajet\\Documents\\inzynieria\\lab4\\code_gen3_a\\Pies.cpp",
+  "file": "C:/Users/kajet/Documents/inzynieria/lab4/code_gen3_a/Pies.cpp",
+  "output": "C:/Users/kajet/Documents/inzynieria/lab4/code_gen3_a/cmake-build-debug/CMakeFiles/code_gen.dir/Pies.cpp.obj"
+},
+{
+  "directory": "C:/Users/kajet/Documents/inzynieria/lab4/code_gen3_a/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.4\\bin\\mingw\\bin\\G__~1.EXE -IC:/Users/kajet/Documents/inzynieria/lab4/code_gen3_a/. -g -std=gnu++14 -fdiagnostics-color=always -o CMakeFiles\\code_gen.dir\\Schronisko.cpp.obj -c C:\\Users\\kajet\\Documents\\inzynieria\\lab4\\code_gen3_a\\Schronisko.cpp",
+  "file": "C:/Users/kajet/Documents/inzynieria/lab4/code_gen3_a/Schronisko.cpp",
+  "output": "C:/Users/kajet/Documents/inzynieria/lab4/code_gen3_a/cmake-build-debug/CMakeFiles/code_gen.dir/Schronisko.cpp.obj"
+},
+{
+  "directory": "C:/Users/kajet/Documents/inzynieria/lab4/code_gen3_a/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.4\\bin\\mingw\\bin\\G__~1.EXE -IC:/Users/kajet/Documents/inzynieria/lab4/code_gen3_a/. -g -std=gnu++14 -fdiagnostics-color=always -o CMakeFiles\\code_gen.dir\\Ssak.cpp.obj -c C:\\Users\\kajet\\Documents\\inzynieria\\lab4\\code_gen3_a\\Ssak.cpp",
+  "file": "C:/Users/kajet/Documents/inzynieria/lab4/code_gen3_a/Ssak.cpp",
+  "output": "C:/Users/kajet/Documents/inzynieria/lab4/code_gen3_a/cmake-build-debug/CMakeFiles/code_gen.dir/Ssak.cpp.obj"
+},
+{
+  "directory": "C:/Users/kajet/Documents/inzynieria/lab4/code_gen3_a/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.4\\bin\\mingw\\bin\\G__~1.EXE -IC:/Users/kajet/Documents/inzynieria/lab4/code_gen3_a/. -g -std=gnu++14 -fdiagnostics-color=always -o CMakeFiles\\code_gen.dir\\main.cpp.obj -c C:\\Users\\kajet\\Documents\\inzynieria\\lab4\\code_gen3_a\\main.cpp",
+  "file": "C:/Users/kajet/Documents/inzynieria/lab4/code_gen3_a/main.cpp",
+  "output": "C:/Users/kajet/Documents/inzynieria/lab4/code_gen3_a/cmake-build-debug/CMakeFiles/code_gen.dir/main.cpp.obj"
+}
+]
